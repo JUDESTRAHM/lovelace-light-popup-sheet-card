@@ -127,17 +127,18 @@ This project is not affiliated with the author of that card.
 
 ## More cards by the same author
 
-- [Light Controls Row](https://github.com/JUDESTRAHM/lovelace-light-controls-row): an entities-card row for lights with sliders, picker and buttons.
-- [Desk Height Card](https://github.com/JUDESTRAHM/lovelace-desk-height-card): sit/stand desk card with height presets.
-- [Room Banner Card](https://github.com/JUDESTRAHM/lovelace-room-banner-card): linkable room banner with live entity glances.
-- [Camera Wall Card](https://github.com/JUDESTRAHM/lovelace-camera-wall-card): one big camera plus thumbnails, jumps to motion.
-- [Entity Panel Card](https://github.com/JUDESTRAHM/lovelace-entity-panel-card): more-info controls inline.
-- [Glance Weather Card](https://github.com/JUDESTRAHM/lovelace-glance-weather-card): compact weather card.
-- [Round Sensor Card](https://github.com/JUDESTRAHM/lovelace-round-sensor-card): circular gauge for one sensor.
-- [Energy Wheel Card](https://github.com/JUDESTRAHM/lovelace-energy-wheel-card): solar, grid, home and battery wheel.
-- [Media Shelf Card](https://github.com/JUDESTRAHM/lovelace-media-shelf-card): browse albums and playlists as a cover grid.
-- [ZHA Device Table Card](https://github.com/JUDESTRAHM/lovelace-zha-device-table-card): sortable Zigbee device table.
-- [Board Monitor Card](https://github.com/JUDESTRAHM/lovelace-board-monitor-card): single-board computer status over MQTT.
+- [activity-feed-card](https://github.com/JUDESTRAHM/activity-feed-card): Activity feed card for Home Assistant: entity changes, calendar events and notifications in one timeline (maintained replacement for home-feed-card) (in HACS default)
+- [lovelace-room-banner-card](https://github.com/JUDESTRAHM/lovelace-room-banner-card): Home Assistant Lovelace card: a linkable room banner with a heading and live entity glances. Dependency-free, with a visual editor (in HACS default)
+- [lovelace-glance-weather-card](https://github.com/JUDESTRAHM/lovelace-glance-weather-card): A compact Home Assistant weather card: condition, temperature, high/low and a few details, with a visual editor (in HACS default)
+- [lovelace-round-sensor-card](https://github.com/JUDESTRAHM/lovelace-round-sensor-card): Circular gauge card for Home Assistant: one sensor as a ring with color stops. Maintained replacement for circle-sensor-card (in HACS default)
+- [lovelace-camera-wall-card](https://github.com/JUDESTRAHM/lovelace-camera-wall-card): Lovelace camera card: one big camera plus thumbnails, jumps to the camera with motion. Visual editor, no dependencies (in HACS default)
+- [lovelace-board-monitor-card](https://github.com/JUDESTRAHM/lovelace-board-monitor-card): Status card for single-board computers reporting over MQTT: temperature, CPU, memory, disk, OS, updates (in HACS default)
+- [lovelace-entity-panel-card](https://github.com/JUDESTRAHM/lovelace-entity-panel-card): Shows the controls of an entity's more-info dialog inline as a Home Assistant card (in HACS default)
+- [lovelace-zha-device-table-card](https://github.com/JUDESTRAHM/lovelace-zha-device-table-card): Sortable table of ZHA (Zigbee) devices with LQI, RSSI, availability and last seen for Home Assistant dashboards (in HACS default)
+- [lovelace-desk-height-card](https://github.com/JUDESTRAHM/lovelace-desk-height-card): Sit/stand desk card for Home Assistant: live height, animated desk drawing, up/down/stop and height presets. Replaces the unmaintained linak-desk-card (in HACS default)
+- [lovelace-energy-wheel-card](https://github.com/JUDESTRAHM/lovelace-energy-wheel-card): Home Assistant card: solar, grid, home and battery as a wheel of animated arrows, with power, energy and money views (HACS custom repository; default listing pending)
+- [lovelace-light-controls-row](https://github.com/JUDESTRAHM/lovelace-light-controls-row): Home Assistant entities-card row for lights: toggle, brightness, color temperature, color sliders, picker and buttons (HACS custom repository; default listing pending)
+- [lovelace-media-shelf-card](https://github.com/JUDESTRAHM/lovelace-media-shelf-card): Home Assistant card: browse playlists or albums of a media player as a cover grid, pick the speaker, tap to play (HACS custom repository; default listing pending)
 
 ## Development
 
